@@ -1,0 +1,358 @@
+/* main.css - Clean, professional, responsive */
+body {
+  font-family: 'Segoe UI', 'Poppins', Arial, sans-serif;
+  background: #f6f8fa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+.centered-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f8fa;
+}
+.login-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 36px 32px 28px 32px;
+  width: 100%;
+  max-width: 370px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.1em;
+  color: #2563eb;
+  text-align: center;
+  margin-bottom: 0.2em;
+}
+.login-title {
+  text-align: center;
+  font-size: 1.2em;
+  color: #444;
+  margin-bottom: 1em;
+}
+.form-group {
+  margin-bottom: 18px;
+}
+.form-group label {
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 6px;
+  display: block;
+}
+input[type="text"], input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  font-size: 1em;
+  background: #f9fafb;
+  margin-top: 4px;
+  margin-bottom: 2px;
+}
+input[type="text"]:focus, input[type="password"]:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+.radio-group {
+  display: flex;
+  gap: 18px;
+  margin-top: 4px;
+}
+.btn, .button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 12px 0;
+  font-size: 1.08em;
+  font-weight: 600;
+  cursor: pointer;
+  width: auto;
+  transition: background 0.2s;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn:hover, .button:hover {
+  background: #1d4ed8;
+}
+.btn-danger {
+  background: #e53e3e;
+}
+.btn-danger:hover {
+  background: #b91c1c;
+}
+.full-width {
+  width: 100%;
+}
+.alert {
+  padding: 12px 16px;
+  border-radius: 7px;
+  margin-bottom: 14px;
+  font-size: 0.98em;
+  text-align: center;
+}
+.alert-error {
+  background: #ffeaea;
+  color: #b91c1c;
+  border: 1px solid #fca5a5;
+}
+.container {
+  max-width: 900px;
+  margin: 36px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+  padding: 32px 24px 40px 24px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+.header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2em;
+  color: #2563eb;
+  margin: 0;
+}
+.logout-btn {
+  margin-left: 16px;
+}
+.main-menu {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+.menu-btn {
+  background: #f1f5f9;
+  color: #2563eb;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  padding: 18px 32px;
+  font-size: 1.1em;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+.menu-btn:hover {
+  background: #2563eb;
+  color: #fff;
+}
+.info-card {
+  background: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 28px 24px;
+  margin-top: 12px;
+}
+.info-card h2 {
+  color: #2563eb;
+  margin-top: 0;
+}
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 18px;
+  max-width: 100%;
+  overflow-x: auto;
+  display: block;
+}
+.info-table th, .info-table td {
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.info-table th.aksi, .info-table td.aksi, .info-table th.nis, .info-table td.nis {
+  white-space: nowrap;
+}
+.info-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #333;
+}
+.main-menu .btn, .main-menu .button, .header .btn, .header .button {
+  font-size: 1em;
+  padding: 12px 24px;
+  min-width: 120px;
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+}
+.action-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  min-width: 140px;
+}
+.action-buttons .btn {
+  min-width: 80px;
+  font-size: 1em;
+  padding: 10px 0;
+  border-radius: 10px;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .container {
+    padding: 12px 4px 24px 4px;
+  }
+  .header, .main-menu {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .login-card {
+    padding: 18px 8px 18px 8px;
+  }
+  .main-menu .btn, .main-menu .button, .header .btn, .header .button {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 1em;
+    padding: 12px 0;
+  }
+}
+
+/* Tambahan dan perbaikan sidebar & konten utama */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 230px;
+  height: 100vh;
+  background: linear-gradient(160deg, #2563eb 60%, #1e40af 100%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 36px 0 0 0;
+  z-index: 100;
+  box-shadow: 2px 0 16px 0 rgba(37,99,235,0.10);
+}
+.sidebar .brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.1em;
+  color: #fff;
+  margin: 0 0 36px 36px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.sidebar-menu {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-left: 20px;
+}
+.sidebar-menu a {
+  color: #fff;
+  background: none;
+  padding: 16px 32px;
+  border-radius: 14px 0 0 14px;
+  font-size: 1.18em;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.22s, color 0.22s, box-shadow 0.22s;
+  box-shadow: none;
+  letter-spacing: 0.5px;
+}
+.sidebar-menu a:hover, .sidebar-menu a.active {
+  background: #1d4ed8;
+  color: #fff;
+  box-shadow: 0 4px 18px 0 rgba(37,99,235,0.13);
+  font-weight: 700;
+  transform: translateX(4px) scale(1.04);
+}
+.sidebar-menu a.active {
+  background: #1741a6;
+  color: #fff;
+  box-shadow: 0 6px 24px 0 rgba(37,99,235,0.18);
+}
+.main-content {
+  margin-left: 240px;
+  padding: 24px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.info-card {
+  max-width: 1100px;
+  margin: 32px auto;
+  background: #f9fafb;
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.info-table {
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 800px) {
+  .sidebar { width: 100px; }
+  .sidebar .brand { font-size: 1.2em; margin-left: 12px; }
+  .sidebar-menu a { font-size: 0.95em; padding: 10px 10px; }
+  .main-content { margin-left: 110px; padding: 12px 2px; }
+  .info-card { padding: 18px 6px; }
+}
+
+/* Perbaikan form slide dan form-card agar font konsisten, ukuran lebih besar, dan animasi lebih lambat */
+.form-card, .form-slide, .form-card * {
+  font-family: 'Segoe UI', 'Poppins', Arial, sans-serif !important;
+}
+.form-card {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+  padding: 48px 40px 36px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  align-items: center;
+}
+.form-card h2 {
+  color: #2563eb;
+  margin-bottom: 18px;
+  text-align: center;
+  font-size: 1.5em;
+}
+.form-group input, .form-group select {
+  font-size: 1.08em;
+  padding: 14px;
+}
+.btn-submit {
+  font-size: 1.1em;
+  padding: 16px 0;
+  border-radius: 10px;
+}
+.form-slide {
+  max-width: 600px;
+  margin: 0 auto 24px auto;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.9s cubic-bezier(.4,2,.6,1), opacity 0.5s;
+}
+.form-slide.active {
+  max-height: 1200px;
+  opacity: 1;
+  transition: max-height 0.9s cubic-bezier(.4,2,.6,1), opacity 0.5s;
+} 

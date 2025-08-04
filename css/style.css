@@ -1,0 +1,793 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+/* --- Animasi fade-in untuk semua halaman --- */
+body {
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    margin: 0;
+    padding: 30px;
+    color: #222;
+    position: relative; /* ini penting biar tetap stabil */
+}
+
+body.fade-in {
+    opacity: 1;
+}
+
+
+h1, h2, h3 {
+    color: #111827;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+a {
+    color: #2563eb; /* blue-600 */
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #1d4ed8; /* blue-700 */
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+    margin-top: 24px;
+}
+
+th, td {
+    padding: 16px 20px;
+    background-color: white;
+    text-align: left;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+    border-radius: 8px;
+    vertical-align: middle;
+}
+
+th {
+    background-color: transparent;
+    color: #6b7280; /* gray-500 */
+    font-weight: 600;
+    box-shadow: none;
+}
+
+tr:hover td {
+    background-color: #eff6ff; /* blue-50 */
+}
+
+button, input[type=submit] {
+    background-color: #2563eb; /* blue-600 */
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 2px 6px rgb(37 99 235 / 0.4);
+}
+
+button:hover, input[type=submit]:hover {
+    background-color: #1d4ed8; /* blue-700 */
+    box-shadow: 0 4px 12px rgb(29 78 216 / 0.6);
+}
+
+/* Link styled as button for actions */
+.action-link {
+    color: #2563eb;
+    font-weight: 600;
+    margin-right: 12px;
+}
+
+.action-link:hover {
+    text-decoration: underline;
+}
+
+/* Container */
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+nav ul li a {
+    font-weight: 600;
+    color: #2563eb;
+}
+
+nav ul li a:hover {
+    color: #1d4ed8;
+}
+/* Navbar button group */
+.navbar {
+    margin-bottom: 24px;
+    background-color: #2563eb;
+    padding: 12px 20px;
+    border-radius: 8px;
+    display: flex;
+    gap: 12px;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+
+.navbar button {
+    background-color: white;
+    color: #2563eb;
+    font-weight: 600;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.navbar button:hover {
+    background-color: #1d4ed8;
+    color: white;
+}
+.dashboard-info {
+    margin-top: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    line-height: 1.6;
+    color: #374151; /* gray-700 */
+}
+/* Login Page */
+/* Import font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+/* Reset & dasar */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+    background-color: #f8fafc;
+    color: #222;
+    overflow-x: hidden;
+}
+
+/* Bar biru horizontal atas (desain aksen) */
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 140px;
+    background: linear-gradient(90deg, #2563eb, #3b82f6);
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+    z-index: 5;
+}
+
+/* Bar biru vertikal kiri (desain aksen) */
+.left-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 90px;       /* sesuaikan dengan lebar bar kiri yang diinginkan */
+    height: 100vh;     /* full tinggi layar */
+    background-color: #3b82f6; /* contoh warna biru */
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 40px;
+    z-index: -1;       /* biar di belakang konten */
+}
+
+
+/* Container utama login biar centered */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+    position: relative;
+    z-index: 10; /* agar di atas money-container dan bar */
+}
+
+/* Header login */
+.login-header {
+    text-align: center;
+    margin-bottom: 24px;
+    z-index: 10;
+}
+
+.login-header h1 {
+    font-size: 2.8em;
+    color: #1e3a8a;
+    margin-bottom: 4px;
+    font-weight: 800;
+}
+
+.login-header .tagline {
+    font-size: 1em;
+    color: #6b7280;
+}
+
+/* Card putih untuk form login */
+.login-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 420px;
+    z-index: 10;
+}
+
+.login-card h2 {
+    margin-bottom: 24px;
+    color: #1f2937;
+}
+
+/* Form login */
+.login-form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    color: #374151;
+    font-weight: 600;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-size: 1em;
+}
+
+.login-form input[type="submit"] {
+    width: 100%;
+    margin-top: 16px;
+    background-color: #2563eb;
+    color: white;
+    font-weight: 600;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-form input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+/* Catatan kecil di bawah form */
+.login-note {
+    font-size: 0.85em;
+    color: #6b7280;
+    margin-top: 12px;
+}
+
+/* Container uang jatuh */
+.money-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none; /* supaya tidak mengganggu klik */
+    overflow: hidden;
+    z-index: 1; /* dibawah login-container dan bar */
+}
+
+/* Gambar uang */
+.money {
+    position: absolute;
+    width: 90px;  /* lebih besar dari sebelumnya */
+    opacity: 0.85;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-fill-mode: forwards;
+}
+
+/* Animasi jatuh */
+@keyframes fall {
+    0% {
+        transform: translateY(-120px) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.8;
+    }
+    90% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Posisi horizontal dan timing animasi tiap money */
+.money1  { left: 5%;  animation-duration: 7s;  animation-delay: 0s; }
+.money2  { left: 15%; animation-duration: 8s;  animation-delay: 1.5s; }
+.money3  { left: 25%; animation-duration: 6.5s; animation-delay: 1s; }
+.money4  { left: 35%; animation-duration: 7.8s; animation-delay: 2.2s; }
+.money5  { left: 45%; animation-duration: 7.2s; animation-delay: 0.7s; }
+.money6  { left: 55%; animation-duration: 8.4s; animation-delay: 1.1s; }
+.money7  { left: 65%; animation-duration: 6.9s; animation-delay: 0.3s; }
+.money8  { left: 75%; animation-duration: 7.6s; animation-delay: 1.9s; }
+.money9  { left: 85%; animation-duration: 7.1s; animation-delay: 0.5s; }
+.money10 { left: 90%; animation-duration: 8.3s; animation-delay: 2.5s; }
+
+/* Login Page */
+body.login-page {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+    color: #222;
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.login-header h1 {
+    font-size: 2.8em;
+    color: white;
+    margin-bottom: 4px;
+    font-weight: 800;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.login-header .tagline {
+    font-size: 1em;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.login-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.login-card h2 {
+    margin-bottom: 24px;
+    color: #1f2937;
+}
+
+.login-form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    transition: all 0.3s ease;
+}
+
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    outline: none;
+}
+
+.login-form input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-form input[type="submit"]:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.login-note {
+    text-align: center;
+    margin-top: 16px;
+    color: #6b7280;
+    font-size: 0.9em;
+}
+
+/* Background Pattern */
+.pattern {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    opacity: 0.1;
+    pointer-events: none;
+    background: 
+        linear-gradient(45deg, #000 25%, transparent 25%) -50px 0,
+        linear-gradient(-45deg, #000 25%, transparent 25%) -50px 0,
+        linear-gradient(45deg, transparent 75%, #000 75%) -50px 0,
+        linear-gradient(-45deg, transparent 75%, #000 75%) -50px 0;
+    background-size: 100px 100px;
+    background-color: transparent;
+}
+
+/* Circles Animation */
+.circles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.circles li {
+    position: absolute;
+    display: block;
+    list-style: none;
+    width: 20px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    animation: animate 25s linear infinite;
+    bottom: -150px;
+}
+
+@keyframes animate {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.5;
+        border-radius: 50%;
+    }
+    100% {
+        transform: translateY(-1000px) rotate(720deg);
+        opacity: 0;
+        border-radius: 50%;
+    }
+}
+
+.circles li:nth-child(1) { left: 25%; width: 80px; height: 80px; animation-delay: 0s; }
+.circles li:nth-child(2) { left: 10%; width: 20px; height: 20px; animation-delay: 2s; animation-duration: 12s; }
+.circles li:nth-child(3) { left: 70%; width: 20px; height: 20px; animation-delay: 4s; }
+.circles li:nth-child(4) { left: 40%; width: 60px; height: 60px; animation-delay: 0s; animation-duration: 18s; }
+.circles li:nth-child(5) { left: 65%; width: 20px; height: 20px; animation-delay: 0s; }
+.circles li:nth-child(6) { left: 75%; width: 110px; height: 110px; animation-delay: 3s; }
+.circles li:nth-child(7) { left: 35%; width: 150px; height: 150px; animation-delay: 7s; }
+.circles li:nth-child(8) { left: 50%; width: 25px; height: 25px; animation-delay: 15s; animation-duration: 45s; }
+.circles li:nth-child(9) { left: 20%; width: 15px; height: 15px; animation-delay: 2s; animation-duration: 35s; }
+.circles li:nth-child(10) { left: 85%; width: 150px; height: 150px; animation-delay: 0s; animation-duration: 11s; }
+
+/* Money Rain Animation */
+.money-rain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.money-bill {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-image: url('../img/money.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.8;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+    animation: moneyFall linear infinite;
+}
+
+@keyframes moneyFall {
+    0% {
+        transform: translateY(-100px) rotate(0deg) scale(1);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.8;
+        transform: translateY(0) rotate(45deg) scale(1.2);
+    }
+    90% {
+        opacity: 0.8;
+        transform: translateY(90vh) rotate(315deg) scale(0.8);
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg) scale(0.6);
+        opacity: 0;
+    }
+}
+
+/* Golden Text Effect */
+.money-text {
+    background: linear-gradient(to right, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+    0% {
+        background-position: 0;
+    }
+    100% {
+        background-position: 200%;
+    }
+}
+
+/* Luxury Card Effect */
+.login-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.8));
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.1),
+        inset 0 0 32px rgba(255, 255, 255, 0.5);
+}
+
+/* Rich Button Style */
+.login-form input[type="submit"] {
+    background: linear-gradient(135deg, #BF953F, #B38728);
+    border: none;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(179, 135, 40, 0.3);
+}
+
+.login-form input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(179, 135, 40, 0.4);
+    background: linear-gradient(135deg, #B38728, #BF953F);
+}
+
+/* Luxury Input Fields */
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(179, 135, 40, 0.3);
+    transition: all 0.3s ease;
+}
+
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+    border-color: #BF953F;
+    box-shadow: 0 0 0 3px rgba(179, 135, 40, 0.1);
+}
+
+/* Rich Label Style */
+.login-form label {
+    color: #B38728;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    letter-spacing: 1px;
+}
+
+/* Login Page Background */
+body.login-page {
+    background: linear-gradient(135deg, #1a1a1a 0%, #363636 100%);
+}
+
+/* Update Pattern */
+.pattern {
+    opacity: 0.15;
+    background: 
+        linear-gradient(45deg, #BF953F 25%, transparent 25%) -50px 0,
+        linear-gradient(-45deg, #BF953F 25%, transparent 25%) -50px 0,
+        linear-gradient(45deg, transparent 75%, #BF953F 75%) -50px 0,
+        linear-gradient(-45deg, transparent 75%, #BF953F 75%) -50px 0;
+    background-size: 100px 100px;
+}
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1a1a 0%, #363636 100%);
+    min-height: 100vh;
+    color: white;
+    padding: 40px 20px;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+body.fade-in {
+    opacity: 1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 30px;
+    background: linear-gradient(to right, #BF953F, #FCF6BA, #B38728, #FBF5B7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+.nav-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 15px 30px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    min-width: 200px;
+}
+
+.nav-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(191, 149, 63, 0.2);
+    border-color: #BF953F;
+}
+
+/* Dashboard Info Card */
+.dashboard-info {
+    margin-top: 40px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    color: #BF953F;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.card p {
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.card strong {
+    color: #FCF6BA;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+th {
+    background: rgba(191, 149, 63, 0.2);
+    color: #FCF6BA;
+    font-weight: bold;
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Action Links */
+.action-link {
+    color: #BF953F;
+    text-decoration: none;
+    margin: 0 5px;
+    transition: color 0.3s ease;
+}
+
+.action-link:hover {
+    color: #FCF6BA;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+    
+    .nav-btn {
+        width: 100%;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+    
+    .container {
+        padding: 20px;
+    }
+}
